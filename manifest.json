@@ -1,0 +1,39 @@
+{
+  "name": "ASA Daily Cash Manager — আশা দৈনিক ক্যাশ হিসাব",
+  "short_name": "ASA ক্যাশ",
+  "description": "আশা (ASA) ঋণ কর্মকর্তাদের দৈনিক ক্যাশ, কর্মীদের আদায়, রেভিনিউ, বিল এবং নগদ টাকার হিসাব সংরক্ষণের অফলাইন PWA অ্যাপ।",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f0f7f3",
+  "theme_color": "#0e6b3d",
+  "lang": "bn",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "id": "./"
+}
